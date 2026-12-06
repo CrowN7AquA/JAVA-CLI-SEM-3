@@ -1,0 +1,19 @@
+PASS: Shuffling preserves correct answer
+PASS: Skip and invalid index never score
+PASS: Score calculates correctly
+PASS: Duplicate options rejected
+Skipped invalid API question.
+PASS: Trivia JSON decode, deduplicate and reject malformed rows
+PASS: Trivia rate limit handled
+PASS: News JSON filtering, null handling and search category
+PASS: News quiz uses real supplied title-summary pairs
+PASS: News quiz needs four distinct headlines
+PASS: Concurrent queue consumes each unique category exactly once
+PASS: Empty queue returns safely
+PASS: Attempt percentage
+PASS: Zero denominator handled
+Enter choice: PASS: CLI choice trims spaces
+
+All 14 checks passed.
+Database connection failed: No suitable driver found for jdbc:mysql://localhost:3306/nowline_db?serverTimezone=UTC&connectTimeout=5000&socketTimeout=10000
+// Quiz evaluation check

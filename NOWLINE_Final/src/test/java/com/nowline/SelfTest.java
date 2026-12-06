@@ -53,3 +53,5 @@ public class SelfTest {
         System.out.println("\nAll " + passed + " checks passed.");
     }
 }
+
+// Quiz answer evaluation and attempt flow check
