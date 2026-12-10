@@ -29,3 +29,4 @@ Local automated tests (executed): see TEST_RESULTS.txt. Java compilation used `j
 
 Do not mark unexecuted tests as passed. For evaluation save screenshots of the actual CLI, MySQL records and exports after performing these checks. Use disposable databases for failure tests.
 
+
